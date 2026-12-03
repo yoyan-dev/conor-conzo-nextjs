@@ -151,4 +151,11 @@ export const testimonials: Testimonial[] = [
     quote:
       "Re-found my love of weightlifting through my sessions with Connor! For the longest time, I was stagnating in the gym and feeling a real loss of confidence from past injuries. Through Connor's training, I was able to build back my former strength and achieve PBs in my squat i thought were unattainable. I really appreciate his dedication, expertise, and ability to make me feel confident to reach higher. I look forward to my gym sessions every week.\nThanks for the confidence and new set of wheels, Connor!",
   },
+  {
+    name: "Gem",
+    rating: 5,
+    type: "Online + in-person",
+    quote:
+      "Coach Conzo is an absolute delight to work with. From form corrections to check ins and being told to rest, it's clear he cares deeply about his clients succeeding in their own journeys. This fella also knows what he's on about and won't bullshit you with trends. Stupid questions? He's got you. Not sure how to do something? He's got you. Something hurts and you need an accommodation? He's GOT YOU.\n\nI've personally grown a great deal not only in terms of strength, but in confidence since I took the jump and started training under his guidance. It has been the best decision of my year, hands down!",
+  },
 ];

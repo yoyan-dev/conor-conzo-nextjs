@@ -118,22 +118,25 @@ export function TestimonialBoard({ reviews }: TestimonialBoardProps) {
       </div>
 
       <TestimonialPagination
-        rows={reviews.map((review, index) => (
-          <tr key={`${review.name}-${index}`}>
-            <th scope="row">{review.name}</th>
-            <td data-label="Type">{review.type || "—"}</td>
-            <td data-label="Rating">
-              {review.rating === undefined ? (
-                "Not rated"
-              ) : (
-                <RatingStars rating={review.rating} />
-              )}
-            </td>
-            <td data-label="Comment" className={styles.comment}>
-              {review.quote}
-            </td>
-          </tr>
-        ))}
+        rows={reviews
+          .slice()
+          .reverse()
+          .map((review, index) => (
+            <tr key={`${review.name}-${index}`}>
+              <th scope="row">{review.name}</th>
+              <td data-label="Type">{review.type || "—"}</td>
+              <td data-label="Rating">
+                {review.rating === undefined ? (
+                  "Not rated"
+                ) : (
+                  <RatingStars rating={review.rating} />
+                )}
+              </td>
+              <td data-label="Comment" className={styles.comment}>
+                {review.quote}
+              </td>
+            </tr>
+          ))}
       />
     </div>
   );
