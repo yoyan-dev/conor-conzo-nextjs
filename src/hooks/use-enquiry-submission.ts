@@ -7,6 +7,7 @@ import type {
   EnquiryFieldErrors,
   EnquiryResponse,
 } from "@/types/forms";
+import { trackMetaLead } from "@/components/analytics/meta-pixel";
 
 const subscribe = () => () => {};
 const getHydrated = () => true;
@@ -70,6 +71,7 @@ export function useEnquirySubmission(draftKey: string) {
       )
         return;
       if (response.ok && body.ok === true) {
+        trackMetaLead();
         // Keep success feedback attached to the cleared draft, without clearing a newer draft.
         const successKey =
           requestGeneration === generation.current

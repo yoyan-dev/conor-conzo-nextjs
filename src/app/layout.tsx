@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { site } from "@/lib/site";
 import { Analytics } from "@vercel/analytics/next";
+import { MetaPixel } from "@/components/analytics/meta-pixel";
 import "./assets/css/globals.css";
 
 const raleway = localFont({
@@ -45,6 +46,7 @@ export default function RootLayout({
         </a>
         {children}
         <Analytics />
+        <MetaPixel />
       </body>
     </html>
   );
